@@ -162,6 +162,7 @@ This list is about the move itself, not about visa rules. Every entry links to t
 
 - [Access NL](https://www.access-nl.org) - Volunteer-run guide to daily life, schooling and healthcare in the Netherlands.
 - [All About Berlin](https://allaboutberlin.com) - Detailed guides to registration, visas, taxes and rentals in Berlin.
+- [Canada One Newcomer Guides](https://github.com/canaone-ca/canada-one) - Plain-language guides in English and Russian on housing, jobs, health care and transit in the first weeks after arriving in Canada.
 - [ch.ch](https://www.ch.ch/en/) - Official Swiss federal information portal for residents.
 - [Citizens Information](https://www.citizensinformation.ie) - Irish public service explaining rights, benefits, housing and healthcare.
 - [Foreign Residents Support Portal](https://www.moj.go.jp/isa/support/portal/index.html) - Japanese government portal for foreign residents, with multilingual life information.
